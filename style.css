@@ -29,3 +29,4 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 32px;margin:2.4em
 .contact p{margin:0 0 1em}.mail{font-weight:640;font-size:clamp(27px,3.6vw,52px);line-height:1.1;letter-spacing:-.03em;text-decoration-thickness:2px;overflow-wrap:anywhere}
 footer{display:flex;flex-wrap:wrap;gap:4px 32px;margin:0 var(--pad);padding:24px 0 max(32px,env(safe-area-inset-bottom));border-top:1px solid var(--line);font-size:15px;color:#4a5c63}footer p{margin:0}
 @media(max-width:759px){.rows li,.about,.contact{grid-template-columns:minmax(0,1fr)}.cols a{padding:10px 0}}
+@media(min-width:760px) and (max-width:1150px){.film.on .say{width:32vw}.film.on .say.first{width:38vw}.film .say h1{font-size:5.4vw}.film.on .say.first p{max-width:32vw}}
